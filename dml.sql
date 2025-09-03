@@ -1,0 +1,144 @@
+USE Feria;
+
+INSERT INTO Feria (nombre_feria, ciudad, fecha_inicio, fecha_fin) VALUES ('Feria Internacional de Innovación', 'Bogotá', '2025-03-01', '2025-03-05');
+INSERT INTO Feria (nombre_feria, ciudad, fecha_inicio, fecha_fin) VALUES ('Expo Tecnología 2025', 'Medellín', '2025-04-10', '2025-04-15');
+INSERT INTO Feria (nombre_feria, ciudad, fecha_inicio, fecha_fin) VALUES ('Feria de Emprendimiento', 'Cali', '2025-05-05', '2025-05-09');
+INSERT INTO Feria (nombre_feria, ciudad, fecha_inicio, fecha_fin) VALUES ('Congreso de Ciencias', 'Barranquilla', '2025-06-12', '2025-06-16');
+INSERT INTO Feria (nombre_feria, ciudad, fecha_inicio, fecha_fin) VALUES ('Expo Salud 2025', 'Cartagena', '2025-07-01', '2025-07-04');
+INSERT INTO Feria (nombre_feria, ciudad, fecha_inicio, fecha_fin) VALUES ('Feria Internacional del Café', 'Pereira', '2025-08-01', '2025-08-05');
+INSERT INTO Feria (nombre_feria, ciudad, fecha_inicio, fecha_fin) VALUES ('Expo Robótica', 'Manizales', '2025-09-10', '2025-09-14');
+INSERT INTO Feria (nombre_feria, ciudad, fecha_inicio, fecha_fin) VALUES ('Feria del Libro Tecnológico', 'Bucaramanga', '2025-10-01', '2025-10-05');
+INSERT INTO Feria (nombre_feria, ciudad, fecha_inicio, fecha_fin) VALUES ('Expo Ambiental', 'Armenia', '2025-11-15', '2025-11-19');
+INSERT INTO Feria (nombre_feria, ciudad, fecha_inicio, fecha_fin) VALUES ('Feria Nacional de Software', 'Cúcuta', '2025-12-01', '2025-12-05');
+
+INSERT INTO Institucion (nombre_institucion) VALUES ('Universidad Nacional');
+INSERT INTO Institucion (nombre_institucion) VALUES ('SENA');
+INSERT INTO Institucion (nombre_institucion) VALUES ('Universidad de los Andes');
+INSERT INTO Institucion (nombre_institucion) VALUES ('EAFIT');
+INSERT INTO Institucion (nombre_institucion) VALUES ('Universidad del Valle');
+INSERT INTO Institucion (nombre_institucion) VALUES ('TecnoAcademia');
+INSERT INTO Institucion (nombre_institucion) VALUES ('Politécnico Jaime Isaza Cadavid');
+INSERT INTO Institucion (nombre_institucion) VALUES ('Universidad Industrial de Santander');
+INSERT INTO Institucion (nombre_institucion) VALUES ('Universidad Javeriana');
+INSERT INTO Institucion (nombre_institucion) VALUES ('Escuela Colombiana de Ingeniería');
+
+INSERT INTO Tipo_Visita (id_feria, nombre_visita, descripcion, precio) VALUES (1, 'General', 'Entrada general para todo público', 20000.00);
+INSERT INTO Tipo_Visita (id_feria, nombre_visita, descripcion, precio) VALUES (1, 'VIP', 'Acceso preferencial con beneficios', 80000.00);
+INSERT INTO Tipo_Visita (id_feria, nombre_visita, descripcion, precio) VALUES (2, 'Estudiantil', 'Entrada con descuento para estudiantes', 10000.00);
+INSERT INTO Tipo_Visita (id_feria, nombre_visita, descripcion, precio) VALUES (2, 'Profesional', 'Acceso completo para profesionales', 50000.00);
+INSERT INTO Tipo_Visita (id_feria, nombre_visita, descripcion, precio) VALUES (3, 'Expositor', 'Acceso exclusivo para expositores', 0.00);
+INSERT INTO Tipo_Visita (id_feria, nombre_visita, descripcion, precio) VALUES (3, 'Conferencista', 'Acceso exclusivo a charlas', 0.00);
+INSERT INTO Tipo_Visita (id_feria, nombre_visita, descripcion, precio) VALUES (4, 'General', 'Entrada general para visitantes', 25000.00);
+INSERT INTO Tipo_Visita (id_feria, nombre_visita, descripcion, precio) VALUES (5, 'VIP', 'Acceso exclusivo a conferencias', 100000.00);
+INSERT INTO Tipo_Visita (id_feria, nombre_visita, descripcion, precio) VALUES (6, 'General', 'Pase diario', 15000.00);
+INSERT INTO Tipo_Visita (id_feria, nombre_visita, descripcion, precio) VALUES (7, 'VIP', 'Acceso total a la feria', 120000.00);
+
+INSERT INTO Rol_Personal (id_feria, nombre_rol, descripcion) VALUES (1, 'Organizador', 'Encargado de coordinar la feria');
+INSERT INTO Rol_Personal (id_feria, nombre_rol, descripcion) VALUES (1, 'Conferencista', 'Persona que dicta charlas');
+INSERT INTO Rol_Personal (id_feria, nombre_rol, descripcion) VALUES (2, 'Guía', 'Acompaña a visitantes en recorridos');
+INSERT INTO Rol_Personal (id_feria, nombre_rol, descripcion) VALUES (2, 'Logística', 'Encargado de la organización física');
+INSERT INTO Rol_Personal (id_feria, nombre_rol, descripcion) VALUES (3, 'Técnico', 'Soporte técnico en stands');
+INSERT INTO Rol_Personal (id_feria, nombre_rol, descripcion) VALUES (3, 'Seguridad', 'Encargado de seguridad');
+INSERT INTO Rol_Personal (id_feria, nombre_rol, descripcion) VALUES (4, 'Organizador', 'Coordina el evento');
+INSERT INTO Rol_Personal (id_feria, nombre_rol, descripcion) VALUES (5, 'Asistente', 'Apoyo en actividades menores');
+INSERT INTO Rol_Personal (id_feria, nombre_rol, descripcion) VALUES (6, 'Traductor', 'Apoyo en idiomas para visitantes');
+INSERT INTO Rol_Personal (id_feria, nombre_rol, descripcion) VALUES (7, 'Guía', 'Encargado de recorridos');
+
+INSERT INTO Personal (id_feria, nombre_personal, contacto, id_rol) VALUES (1, 'Carlos Gómez', 'carlos@email.com', 1);
+INSERT INTO Personal (id_feria, nombre_personal, contacto, id_rol) VALUES (1, 'Ana Torres', 'ana@email.com', 2);
+INSERT INTO Personal (id_feria, nombre_personal, contacto, id_rol) VALUES (2, 'Luis Fernández', 'luis@email.com', 3);
+INSERT INTO Personal (id_feria, nombre_personal, contacto, id_rol) VALUES (2, 'María López', 'maria@email.com', 4);
+INSERT INTO Personal (id_feria, nombre_personal, contacto, id_rol) VALUES (3, 'Andrés Pérez', 'andres@email.com', 5);
+INSERT INTO Personal (id_feria, nombre_personal, contacto, id_rol) VALUES (3, 'Laura Sánchez', 'laura@email.com', 6);
+INSERT INTO Personal (id_feria, nombre_personal, contacto, id_rol) VALUES (4, 'Jorge Ramírez', 'jorge@email.com', 7);
+INSERT INTO Personal (id_feria, nombre_personal, contacto, id_rol) VALUES (5, 'Paula Ríos', 'paula@email.com', 8);
+INSERT INTO Personal (id_feria, nombre_personal, contacto, id_rol) VALUES (6, 'Ricardo Díaz', 'ricardo@email.com', 9);
+INSERT INTO Personal (id_feria, nombre_personal, contacto, id_rol) VALUES (7, 'Sofía Mendoza', 'sofia@email.com', 10);
+
+INSERT INTO Charlas (id_feria, id_personal, duracion, tema, cantidad_limite, patrocinador) VALUES (1, 2, 60, 'Innovación en tecnología', 100, 1);
+INSERT INTO Charlas (id_feria, id_personal, duracion, tema, cantidad_limite, patrocinador) VALUES (1, 1, 45, 'Futuro de la robótica', 80, 2);
+INSERT INTO Charlas (id_feria, id_personal, duracion, tema, cantidad_limite, patrocinador) VALUES (2, 3, 30, 'Energías renovables', 50, 3);
+INSERT INTO Charlas (id_feria, id_personal, duracion, tema, cantidad_limite, patrocinador) VALUES (2, 4, 90, 'Inteligencia artificial', 120, 4);
+INSERT INTO Charlas (id_feria, id_personal, duracion, tema, cantidad_limite, patrocinador) VALUES (3, 5, 40, 'Desarrollo de software', 70, 5);
+INSERT INTO Charlas (id_feria, id_personal, duracion, tema, cantidad_limite, patrocinador) VALUES (3, 6, 60, 'Ciberseguridad', 60, 6);
+INSERT INTO Charlas (id_feria, id_personal, duracion, tema, cantidad_limite, patrocinador) VALUES (4, 7, 50, 'Avances en medicina', 90, 7);
+INSERT INTO Charlas (id_feria, id_personal, duracion, tema, cantidad_limite, patrocinador) VALUES (5, 8, 30, 'Nutrición y salud', 40, 8);
+INSERT INTO Charlas (id_feria, id_personal, duracion, tema, cantidad_limite, patrocinador) VALUES (6, 9, 70, 'Agricultura inteligente', 100, 9);
+INSERT INTO Charlas (id_feria, id_personal, duracion, tema, cantidad_limite, patrocinador) VALUES (7, 10, 80, 'Robótica en la educación', 110, 10);
+
+INSERT INTO Visitante (id_feria, nombre_visitante, contacto, id_tipo) VALUES (1, 'Pedro López', 'pedro@email.com', 1);
+INSERT INTO Visitante (id_feria, nombre_visitante, contacto, id_tipo) VALUES (1, 'Lucía Martínez', 'lucia@email.com', 2);
+INSERT INTO Visitante (id_feria, nombre_visitante, contacto, id_tipo) VALUES (2, 'Daniel Gómez', 'daniel@email.com', 3);
+INSERT INTO Visitante (id_feria, nombre_visitante, contacto, id_tipo) VALUES (2, 'Valentina Ríos', 'valentina@email.com', 4);
+INSERT INTO Visitante (id_feria, nombre_visitante, contacto, id_tipo) VALUES (3, 'Mateo Fernández', 'mateo@email.com', 5);
+INSERT INTO Visitante (id_feria, nombre_visitante, contacto, id_tipo) VALUES (3, 'Isabella Torres', 'isabella@email.com', 6);
+INSERT INTO Visitante (id_feria, nombre_visitante, contacto, id_tipo) VALUES (4, 'Camilo Díaz', 'camilo@email.com', 7);
+INSERT INTO Visitante (id_feria, nombre_visitante, contacto, id_tipo) VALUES (5, 'Mariana Jiménez', 'mariana@email.com', 8);
+INSERT INTO Visitante (id_feria, nombre_visitante, contacto, id_tipo) VALUES (6, 'Sebastián Álvarez', 'sebastian@email.com', 9);
+INSERT INTO Visitante (id_feria, nombre_visitante, contacto, id_tipo) VALUES (7, 'Gabriela Romero', 'gabriela@email.com', 10);
+
+INSERT INTO Pabellones (id_feria, nombre_pabellon, tematica, cantidad_limite) VALUES (1, 'Pabellón Innovación', 'Tecnología avanzada', 200);
+INSERT INTO Pabellones (id_feria, nombre_pabellon, tematica, cantidad_limite) VALUES (1, 'Pabellón Educación', 'Educación tecnológica', 150);
+INSERT INTO Pabellones (id_feria, nombre_pabellon, tematica, cantidad_limite) VALUES (2, 'Pabellón Energía', 'Energías limpias', 100);
+INSERT INTO Pabellones (id_feria, nombre_pabellon, tematica, cantidad_limite) VALUES (2, 'Pabellón Robótica', 'Avances en robótica', 120);
+INSERT INTO Pabellones (id_feria, nombre_pabellon, tematica, cantidad_limite) VALUES (3, 'Pabellón Software', 'Desarrollo de software', 180);
+INSERT INTO Pabellones (id_feria, nombre_pabellon, tematica, cantidad_limite) VALUES (3, 'Pabellón Ciberseguridad', 'Protección digital', 90);
+INSERT INTO Pabellones (id_feria, nombre_pabellon, tematica, cantidad_limite) VALUES (4, 'Pabellón Medicina', 'Avances médicos', 150);
+INSERT INTO Pabellones (id_feria, nombre_pabellon, tematica, cantidad_limite) VALUES (5, 'Pabellón Salud', 'Cuidados de la salud', 130);
+INSERT INTO Pabellones (id_feria, nombre_pabellon, tematica, cantidad_limite) VALUES (6, 'Pabellón Agro', 'Agricultura moderna', 140);
+INSERT INTO Pabellones (id_feria, nombre_pabellon, tematica, cantidad_limite) VALUES (7, 'Pabellón Robótica Educativa', 'Robótica para niños', 100);
+
+INSERT INTO Stands (nombre_stand, id_institucion, id_personal, id_pabellon) VALUES ('Stand Innovación', 1, 1, 1);
+INSERT INTO Stands (nombre_stand, id_institucion, id_personal, id_pabellon) VALUES ('Stand Educación', 2, 2, 2);
+INSERT INTO Stands (nombre_stand, id_institucion, id_personal, id_pabellon) VALUES ('Stand Energía', 3, 3, 3);
+INSERT INTO Stands (nombre_stand, id_institucion, id_personal, id_pabellon) VALUES ('Stand Robótica', 4, 4, 4);
+INSERT INTO Stands (nombre_stand, id_institucion, id_personal, id_pabellon) VALUES ('Stand Software', 5, 5, 5);
+INSERT INTO Stands (nombre_stand, id_institucion, id_personal, id_pabellon) VALUES ('Stand Ciberseguridad', 6, 6, 6);
+INSERT INTO Stands (nombre_stand, id_institucion, id_personal, id_pabellon) VALUES ('Stand Medicina', 7, 7, 7);
+INSERT INTO Stands (nombre_stand, id_institucion, id_personal, id_pabellon) VALUES ('Stand Salud', 8, 8, 8);
+INSERT INTO Stands (nombre_stand, id_institucion, id_personal, id_pabellon) VALUES ('Stand Agro', 9, 9, 9);
+INSERT INTO Stands (nombre_stand, id_institucion, id_personal, id_pabellon) VALUES ('Stand Robótica Educativa', 10, 10, 10);
+
+INSERT INTO Productos (id_feria, id_institucion, nombre_producto, descripcion) VALUES (1, 1, 'Robot Educativo', 'Robot diseñado para enseñanza en colegios');
+INSERT INTO Productos (id_feria, id_institucion, nombre_producto, descripcion) VALUES (1, 2, 'Aplicación de Aprendizaje', 'App para enseñanza virtual');
+INSERT INTO Productos (id_feria, id_institucion, nombre_producto, descripcion) VALUES (2, 3, 'Panel Solar Portátil', 'Dispositivo para energía solar móvil');
+INSERT INTO Productos (id_feria, id_institucion, nombre_producto, descripcion) VALUES (2, 4, 'Robot Autónomo', 'Robot con navegación autónoma');
+INSERT INTO Productos (id_feria, id_institucion, nombre_producto, descripcion) VALUES (3, 5, 'Software Empresarial', 'Plataforma de gestión empresarial');
+INSERT INTO Productos (id_feria, id_institucion, nombre_producto, descripcion) VALUES (3, 6, 'Sistema de Ciberseguridad', 'Software para protección de datos');
+INSERT INTO Productos (id_feria, id_institucion, nombre_producto, descripcion) VALUES (4, 7, 'Dispositivo Médico', 'Equipo para diagnóstico médico');
+INSERT INTO Productos (id_feria, id_institucion, nombre_producto, descripcion) VALUES (5, 8, 'Suplemento Nutricional', 'Producto para mejorar la salud');
+INSERT INTO Productos (id_feria, id_institucion, nombre_producto, descripcion) VALUES (6, 9, 'Sensor de Cultivos', 'Dispositivo para medir humedad y nutrientes');
+INSERT INTO Productos (id_feria, id_institucion, nombre_producto, descripcion) VALUES (7, 10, 'Kit Robótica Infantil', 'Kit para niños sobre robótica');
+
+INSERT INTO Producto_Responsable (id_producto, id_personal) VALUES (1, 1);
+INSERT INTO Producto_Responsable (id_producto, id_personal) VALUES (2, 2);
+INSERT INTO Producto_Responsable (id_producto, id_personal) VALUES (3, 3);
+INSERT INTO Producto_Responsable (id_producto, id_personal) VALUES (4, 4);
+INSERT INTO Producto_Responsable (id_producto, id_personal) VALUES (5, 5);
+INSERT INTO Producto_Responsable (id_producto, id_personal) VALUES (6, 6);
+INSERT INTO Producto_Responsable (id_producto, id_personal) VALUES (7, 7);
+INSERT INTO Producto_Responsable (id_producto, id_personal) VALUES (8, 8);
+INSERT INTO Producto_Responsable (id_producto, id_personal) VALUES (9, 9);
+INSERT INTO Producto_Responsable (id_producto, id_personal) VALUES (10, 10);
+
+INSERT INTO Exhibicion (id_producto, id_stand) VALUES (1, 1);
+INSERT INTO Exhibicion (id_producto, id_stand) VALUES (2, 2);
+INSERT INTO Exhibicion (id_producto, id_stand) VALUES (3, 3);
+INSERT INTO Exhibicion (id_producto, id_stand) VALUES (4, 4);
+INSERT INTO Exhibicion (id_producto, id_stand) VALUES (5, 5);
+INSERT INTO Exhibicion (id_producto, id_stand) VALUES (6, 6);
+INSERT INTO Exhibicion (id_producto, id_stand) VALUES (7, 7);
+INSERT INTO Exhibicion (id_producto, id_stand) VALUES (8, 8);
+INSERT INTO Exhibicion (id_producto, id_stand) VALUES (9, 9);
+INSERT INTO Exhibicion (id_producto, id_stand) VALUES (10, 10);
+
+INSERT INTO Asistencias (id_feria, id_visitante, id_charla) VALUES (1, 1, 1);
+INSERT INTO Asistencias (id_feria, id_visitante, id_charla) VALUES (2, 2, 2);
+INSERT INTO Asistencias (id_feria, id_visitante, id_charla) VALUES (3, 3, 3);
+INSERT INTO Asistencias (id_feria, id_visitante, id_charla) VALUES (4, 4, 4);
+INSERT INTO Asistencias (id_feria, id_visitante, id_charla) VALUES (5, 5, 5);
+INSERT INTO Asistencias (id_feria, id_visitante, id_charla) VALUES (6, 6, 6);
+INSERT INTO Asistencias (id_feria, id_visitante, id_charla) VALUES (7, 7, 7);
+INSERT INTO Asistencias (id_feria, id_visitante, id_charla) VALUES (8, 8, 8);
+INSERT INTO Asistencias (id_feria, id_visitante, id_charla) VALUES (9, 9, 9);
+INSERT INTO Asistencias (id_feria, id_visitante, id_charla) VALUES (10, 10, 10);
